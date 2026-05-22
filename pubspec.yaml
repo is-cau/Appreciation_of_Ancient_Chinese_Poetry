@@ -1,0 +1,31 @@
+name: gushici
+description: "诗语 - 离线古风抽签"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+
+  # 暂不打包自定义字体，使用系统中文字体（serif 后备），避免 APK 体积过大。
+  # 后续可放入子集化字体到 assets/fonts/ 并在此声明。
