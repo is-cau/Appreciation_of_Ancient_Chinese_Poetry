@@ -70,7 +70,7 @@ class SettingsPage extends ConsumerWidget {
               _InfoCard(
                 icon: Icons.menu_book_outlined,
                 title: '诗词收录',
-                subtitle: '100首古诗词 · 100条千古名句',
+                subtitle: '300首古诗词 · 300条千古名句',
               ),
               const SizedBox(height: 24),
 

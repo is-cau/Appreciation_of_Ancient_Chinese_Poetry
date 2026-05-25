@@ -43,3 +43,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Screenshots
+screenshot*.png
+
+# Development helper scripts
+scripts/
+
+# Data backup files
+*.backup
+*.backup2
+*.notes_fix_backup

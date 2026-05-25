@@ -73,7 +73,7 @@ class FamousLine {
         id: json['id'] as int,
         line: json['line'] as String,
         poemId: json['poem_id'] as int,
-        explanation: json['explanation'] as String,
+        explanation: json['explanation'] as String? ?? '',
         theme: json['theme'] as String? ?? '',
         notes: (json['notes'] as List?)
                 ?.map((e) => WordNote.fromJson(e as Map<String, dynamic>))
